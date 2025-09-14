@@ -1,0 +1,253 @@
+#contact,
+#footer {
+  transition: background .3s, color .3s
+}
+
+:root {
+  --hero-gradient-light: linear-gradient(135deg, #eef2ff, #f0fdf4);
+  --hero-gradient-dark: linear-gradient(135deg, #0b1020, #0d1b1e)
+}
+
+body {
+  scroll-behavior: smooth
+}
+
+main {
+  padding-top: 4.75rem
+}
+
+#hero {
+  min-height: calc(100vh - 4.75rem);
+  display: grid;
+  place-items: center;
+  background: var(--hero-gradient-light)
+}
+
+html[data-bs-theme=dark] #hero {
+  background: var(--hero-gradient-dark)
+}
+
+.badge-stack i {
+  margin-right: .35rem
+}
+
+.hero-card {
+  border-radius: 1.25rem;
+  padding: 1rem;
+  border: 1px solid rgba(0, 0, 0, .06);
+  background: rgba(255, 255, 255, .75);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+  backdrop-filter: blur(6px)
+}
+
+.portfolio-card,
+.service-card,
+.skill-card {
+  background: #fff;
+  transition: transform .3s, box-shadow .3s
+}
+
+html[data-bs-theme=dark] .hero-card {
+  background: rgba(17, 25, 40, .55);
+  border-color: rgba(255, 255, 255, .08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .35)
+}
+
+.cta-wrap .btn {
+  margin-right: .5rem;
+  margin-bottom: .5rem
+}
+
+.navbar .nav-link {
+  transition: color .2s, opacity .2s
+}
+
+.navbar .nav-link:hover {
+  opacity: .8
+}
+
+.hero-img-wrapper {
+  max-width: 300px;
+  margin: 0 auto
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+  border: 5px solid #fff;
+  object-fit: cover
+}
+
+html[data-bs-theme=dark] .hero-img {
+  border-color: rgba(255, 255, 255, .2)
+}
+
+.service-card {
+  border-radius: 1rem
+}
+
+.portfolio-card:hover,
+.service-card:hover,
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, .12)
+}
+
+html[data-bs-theme=dark] .portfolio-card,
+html[data-bs-theme=dark] .service-card,
+html[data-bs-theme=dark] .skill-card {
+  background: #1a1f2c;
+  border: 1px solid rgba(255, 255, 255, .08)
+}
+
+.portfolio-card img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%
+}
+
+.text-purple {
+  color: #7952b3
+}
+
+.text-bg-purple {
+  background-color: #7952b3 !important
+}
+
+#about img {
+  object-fit: cover;
+  max-height: 400px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, .15)
+}
+
+#about .btn {
+  transition: .3s ease-in-out
+}
+
+#about .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 123, 255, .3)
+}
+
+body.dark-mode #why-choose-me {
+  background-color: #121212;
+  color: #f8f9fa
+}
+
+#why-choose-me .card-body h5,
+#why-choose-me .card-body p,
+#why-choose-me h2 {
+  transition: color .3s
+}
+
+body.dark-mode #why-choose-me .card-body h5,
+body.dark-mode #why-choose-me .card-body p,
+body.dark-mode #why-choose-me h2 {
+  color: #f8f9fa
+}
+
+#why-choose-me .card {
+  transition: transform .3s, background .3s
+}
+
+#cardi {
+  border: 2px solid #3939cc;
+  border-radius: 15%
+}
+
+#why-choose-me .card:hover {
+  transform: translateY(-8px)
+}
+
+body.dark-mode #why-choose-me .card {
+  background-color: #1e1e1e
+}
+
+#contact {
+  background-color: #f8f9fa;
+  color: #212529
+}
+
+.contact-form {
+  background-color: #fff;
+  border: 1px solid rgba(0, 0, 0, .1);
+  transition: background .3s, color .3s, border .3s
+}
+
+#contact .form-control {
+  background-color: #fff;
+  color: #212529;
+  border: 1px solid rgba(0, 0, 0, .15)
+}
+
+#contact .form-control::placeholder {
+  color: rgba(0, 0, 0, .5)
+}
+
+.social-icons a {
+  color: #212529;
+  transition: color .2s, transform .2s
+}
+
+#footer .social-icons a:hover,
+.social-icons a:hover {
+  color: #0d6efd;
+  transform: translateY(-3px)
+}
+
+html[data-bs-theme=dark] #contact {
+  background-color: #2e2f34;
+  color: #f1f5f9
+}
+
+html[data-bs-theme=dark] .contact-form {
+  background-color: #1e293b;
+  border: 1px solid rgba(255, 255, 255, .1)
+}
+
+html[data-bs-theme=dark] #contact .form-control {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border: 1px solid rgba(255, 255, 255, .15)
+}
+
+html[data-bs-theme=dark] #contact .form-control::placeholder {
+  color: rgba(255, 255, 255, .4)
+}
+
+html[data-bs-theme=dark] #footer .social-icons a,
+html[data-bs-theme=dark] .social-icons a {
+  color: #f1f5f9
+}
+
+html[data-bs-theme=dark] .social-icons a:hover {
+  color: #0d6efd
+}
+
+#footer {
+  background-color: inherit;
+  color: inherit;
+  border-top: 1px solid rgba(0, 0, 0, .1)
+}
+
+#footer .social-icons a {
+  color: inherit;
+  transition: color .2s, transform .2s
+}
+
+#footer .back-to-top {
+  border-radius: 30px;
+  font-weight: 600;
+  transition: transform .2s
+}
+
+#footer .back-to-top:hover {
+  transform: translateY(-2px)
+}
+
+html[data-bs-theme=dark] #footer {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border-top: 1px solid rgba(255, 255, 255, .1)
+}
